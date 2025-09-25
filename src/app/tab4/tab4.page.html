@@ -1,0 +1,38 @@
+<ion-header [translucent]="true">
+  <ion-toolbar class="ion-toolbar" color="success">
+    <ion-title>
+      Settings
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+<ion-content>
+
+<div id="iconTime">
+  <img src="assets/Logo.jpeg" width="150" height="150">
+</div>
+
+
+<div id="lbl2">
+  <strong>VOLUME DO JOGO</strong>
+</div>
+
+<div id="volume">
+<ion-range>
+  <ion-icon slot="start" name="volume-mute-outline"></ion-icon>
+  <ion-icon slot="end" name="volume-high-outline"></ion-icon>
+</ion-range>
+</div>
+
+<div id="btnSobre">
+  <ion-button expand="block" color="success" (click)="telaSobre()">Sobre</ion-button>
+</div>
+
+<div id="btnFale">
+<ion-button expand="block" (click)="whats()"color="success">Fale Conosco</ion-button>
+</div>
+
+<div id="btnSair">
+<ion-button expand="block" color="success"  (click)="logout()">Sair da Conta</ion-button>
+</div>
+</ion-content>
+

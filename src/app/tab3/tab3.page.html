@@ -1,0 +1,442 @@
+<ion-header [translucent]="true">
+  <ion-toolbar class="ion-toolbar" color="success">
+    <ion-title> Loja/Mascote </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <!--Padrão-->
+  <div class="creditos">
+    <h6><strong>Quantidade de XP:</strong></h6>
+    <label ><b>${{str}}</b></label>
+  </div>
+  <div class="mascote">
+    <h5>Mascote</h5>
+  </div>
+  <img id="penguim" [src]="mySource" />
+  <div class="loja">
+    <h5>Loja</h5>
+  </div>
+
+  <ion-item lines="full">
+    <ion-thumbnail slot="start">
+      <img src="/assets/Padrao.png" />
+    </ion-thumbnail>
+
+    <ion-label class="ion-text-wrap">
+      <div>
+        <h1>Padrão</h1>
+        <h2>Valor: Gratuito</h2>
+        <ion-button
+          id="habilitarPadrao"
+          class="ion-button-equip"
+          color="success"
+          (click)="mudarPadrao()"
+          >Equipar</ion-button
+        >
+      </div>
+    </ion-label>
+  </ion-item>
+
+  <!--Astronauta-->
+  <ion-item lines="full">
+    <ion-thumbnail slot="start">
+      <img id="astronauta" src="/assets/Astronauta.png" />
+    </ion-thumbnail>
+
+    <ion-label class="ion-text-wrap">
+      <div>
+        <h1>Astronauta</h1>
+        <h2>Valor: 10000 de experiência</h2>
+        <ion-button
+          id="buyButtonAstronauta"
+          class="ion-button-buy"
+          color="success"
+          (click)="disableButA('habilitarAstronauta')"
+          >Compra</ion-button
+        >
+        <ion-button
+          id="habilitarAstronauta"
+          class="ion-button-equip"
+          color="success"
+          [disabled]="true"
+          (click)="mudar()"
+          >Equipar</ion-button
+        >
+      </div>
+    </ion-label>
+  </ion-item>
+  <!--AstronautaF-->
+  <ion-item lines="full">
+    <ion-thumbnail slot="start">
+      <img id="astronauta" src="/assets/AstronautaF.png" />
+    </ion-thumbnail>
+
+    <ion-label class="ion-text-wrap">
+      <div>
+        <h1>Astronauta</h1>
+        <h2>Valor: 10000 de experiência</h2>
+        <ion-button
+          id="buyButtonAstronautaF"
+          class="ion-button-buy"
+          color="success"
+          (click)="disableButAF('habilitarAstronautaF')"
+          >Compra</ion-button
+        >
+        <ion-button
+          id="habilitarAstronautaF"
+          class="ion-button-equip"
+          color="success"
+          [disabled]="true"
+          (click)="mudarF()"
+          >Equipar</ion-button
+        >
+      </div>
+    </ion-label>
+  </ion-item>
+    <!--AstronautaF-->
+  <!--Fantasma-->
+  <ion-item lines="full">
+    <ion-thumbnail slot="start">
+      <img src="/assets/Fantasma.png" />
+    </ion-thumbnail>
+
+    <ion-label class="ion-text-wrap">
+      <div>
+        <h1>Fantasma</h1>
+        <h2>Valor: 15000 de experiência</h2>
+        <ion-button
+          id="buyButtonFantasma"
+          class="ion-button-buy"
+          color="success"
+          (click)="disableButF('habilitarFantasma')"
+          >Compra</ion-button
+        >
+        <ion-button
+          id="habilitarFantasma"
+          class="ion-button-equip"
+          color="success"
+          [disabled]="true"
+          (click)="mudar1()"
+          >Equipar</ion-button
+        >
+      </div>
+    </ion-label>
+  </ion-item>
+
+  <!--Jetpack-->
+  <ion-item lines="full">
+    <ion-thumbnail slot="start">
+      <img src="/assets/Jetpack.png" />
+    </ion-thumbnail>
+
+    <ion-label class="ion-text-wrap">
+      <div>
+        <h1>Jetpack</h1>
+        <h2>Valor: 25000 de experiência</h2>
+        <ion-button
+          id="buyButtonJetpack"
+          class="ion-button-buy"
+          color="success"
+          (click)="disableButJ('habilitarJetpack')"
+          >Compra</ion-button
+        >
+        <ion-button
+          id="habilitarJetpack"
+          class="ion-button-equip"
+          color="success"
+          [disabled]="true"
+          (click)="mudar2()"
+          >Equipar</ion-button
+        >
+      </div>
+    </ion-label>
+  </ion-item>
+
+  <!--Legionário-->
+  <ion-item lines="full">
+    <ion-thumbnail slot="start">
+      <img src="/assets/Legionário.png" />
+    </ion-thumbnail>
+
+    <ion-label class="ion-text-wrap">
+      <div>
+        <h1>Legionário</h1>
+        <h2>Valor: 20000 de experiência</h2>
+        <ion-button
+          id="buyButtonLegionario"
+          class="ion-button-buy"
+          color="success"
+          (click)="disableButL('habilitarLegionario')"
+          >Compra</ion-button
+        >
+        <ion-button
+          id="habilitarLegionario"
+          class="ion-button-equip"
+          color="success"
+          [disabled]="true"
+          (click)="mudar3()"
+          >Equipar</ion-button
+        >
+      </div>
+    </ion-label>
+  </ion-item>
+
+  <!--Mágico-->
+  <ion-item lines="full">
+    <ion-thumbnail slot="start">
+      <img src="/assets/Mágico.png" />
+    </ion-thumbnail>
+
+    <ion-label class="ion-text-wrap">
+      <div>
+        <h1>Mágico</h1>
+        <h2>Valor: 35000 de experiência</h2>
+        <ion-button
+          id="buyButtonMagico"
+          class="ion-button-buy"
+          color="success"
+          (click)="disableButM('habilitarMagico')"
+          >Compra</ion-button
+        >
+        <ion-button
+          id="habilitarMagico"
+          class="ion-button-equip"
+          color="success"
+          [disabled]="true"
+          (click)="mudar4()"
+          >Equipar</ion-button
+        >
+      </div>
+    </ion-label>
+  </ion-item>
+
+  <!--Ninja-->
+  <ion-item lines="full">
+    <ion-thumbnail slot="start">
+      <img src="/assets/Ninja.png" />
+    </ion-thumbnail>
+
+    <ion-label class="ion-text-wrap">
+      <div>
+        <h1>Ninja</h1>
+        <h2>Valor: 40000 de experiência</h2>
+        <ion-button
+          id="buyButtonNinja"
+          class="ion-button-buy"
+          color="success"
+          (click)="disableButN('habilitarNinja')"
+          >Compra</ion-button
+        >
+        <ion-button
+          id="habilitarNinja"
+          class="ion-button-equip"
+          color="success"
+          [disabled]="true"
+          (click)="mudar5()"
+          >Equipar</ion-button
+        >
+      </div>
+    </ion-label>
+  </ion-item>
+  <!--NinjaF-->
+  <ion-item lines="full">
+    <ion-thumbnail slot="start">
+      <img src="/assets/NinjaF.png" />
+    </ion-thumbnail>
+
+    <ion-label class="ion-text-wrap">
+      <div>
+        <h1>Ninja</h1>
+        <h2>Valor: 40000 de experiência</h2>
+        <ion-button
+          id="buyButtonNinjaF"
+          class="ion-button-buy"
+          color="success"
+          (click)="disableButNF('habilitarNinjaF')"
+          >Compra</ion-button
+        >
+        <ion-button
+          id="habilitarNinjaF"
+          class="ion-button-equip"
+          color="success"
+          [disabled]="true"
+          (click)="mudar5F()"
+          >Equipar</ion-button
+        >
+      </div>
+    </ion-label>
+  </ion-item>
+  <!--NinjaF-->
+  <!--Pirata-->
+  <ion-item lines="full">
+    <ion-thumbnail slot="start">
+      <img src="/assets/Pirata.png" />
+    </ion-thumbnail>
+
+    <ion-label class="ion-text-wrap">
+      <div>
+        <h1>Pirata</h1>
+        <h2>Valor: 32000 de experiência</h2>
+        <ion-button
+          id="buyButtonPirata"
+          class="ion-button-buy"
+          color="success"
+          (click)="disableButPi('habilitarPirata')"
+          >Compra</ion-button
+        >
+        <ion-button
+          id="habilitarPirata"
+          class="ion-button-equip"
+          color="success"
+          [disabled]="true"
+          (click)="mudar6()"
+          >Equipar</ion-button
+        >
+      </div>
+    </ion-label>
+  </ion-item>
+ <!--PirataF-->
+ <ion-item lines="full">
+  <ion-thumbnail slot="start">
+    <img src="/assets/PirataF.png" />
+  </ion-thumbnail>
+
+  <ion-label class="ion-text-wrap">
+    <div>
+      <h1>Pirata</h1>
+      <h2>Valor: 32000 de experiência</h2>
+      <ion-button
+        id="buyButtonPirataF"
+        class="ion-button-buy"
+        color="success"
+        (click)="disableButPiF('habilitarPirataF')"
+        >Compra</ion-button
+      >
+      <ion-button
+        id="habilitarPirataF"
+        class="ion-button-equip"
+        color="success"
+        [disabled]="true"
+        (click)="mudar6F()"
+        >Equipar</ion-button
+      >
+    </div>
+  </ion-label>
+</ion-item>
+  <!--PirataF-->
+  <!--Pistoleiro-->
+  <ion-item lines="full">
+    <ion-thumbnail slot="start">
+      <img src="/assets/Pistoleiro.png" />
+    </ion-thumbnail>
+
+    <ion-label class="ion-text-wrap">
+      <div>
+        <h1>Pistoleiro</h1>
+        <h2>Valor: 10000 de experiência</h2>
+        <ion-button
+          id="buyButtonPistoleiro"
+          class="ion-button-buy"
+          color="success"
+          (click)="disableButP('habilitarPistoleiro')"
+          >Compra</ion-button
+        >
+        <ion-button
+          id="habilitarPistoleiro"
+          class="ion-button-equip"
+          color="success"
+          [disabled]="true"
+          (click)="mudar7()"
+          >Equipar</ion-button
+        >
+      </div>
+    </ion-label>
+  </ion-item>
+<!--Pistoleira-->
+<ion-item lines="full">
+  <ion-thumbnail slot="start">
+    <img src="/assets/Pistoleira.png" />
+  </ion-thumbnail>
+
+  <ion-label class="ion-text-wrap">
+    <div>
+      <h1>Pistoleiro</h1>
+      <h2>Valor: 10000 de experiência</h2>
+      <ion-button
+        id="buyButtonPistoleira"
+        class="ion-button-buy"
+        color="success"
+        (click)="disableButPA('habilitarPistoleira')"
+        >Compra</ion-button
+      >
+      <ion-button
+        id="habilitarPistoleira"
+        class="ion-button-equip"
+        color="success"
+        [disabled]="true"
+        (click)="mudar7A()"
+        >Equipar</ion-button
+      >
+    </div>
+  </ion-label>
+</ion-item>
+<!--Pistoleira-->
+  <!--Terninho-->
+  <ion-item lines="full">
+    <ion-thumbnail slot="start">
+      <img src="/assets/Terninho.png" />
+    </ion-thumbnail>
+
+    <ion-label class="ion-text-wrap">
+      <div>
+        <h1>Terninho</h1>
+        <h2>Valor: 60000 de experiência</h2>
+        <ion-button
+          id="buyButtonTerninho"
+          class="ion-button-buy"
+          color="success"
+          (click)="disableButT('habilitarTerninho')"
+          >Compra</ion-button
+        >
+        <ion-button
+          id="habilitarTerninho"
+          class="ion-button-equip"
+          color="success"
+          [disabled]="true"
+          (click)="mudar8()"
+          >Equipar</ion-button
+        >
+      </div>
+    </ion-label>
+  </ion-item>
+
+  <!--Viking-->
+  <ion-item lines="full">
+    <ion-thumbnail slot="start">
+      <img src="/assets/Viking.png" />
+    </ion-thumbnail>
+
+    <ion-label class="ion-text-wrap">
+      <div>
+        <h1>Viking</h1>
+        <h2>Valor: 45000 de experiência</h2>
+        <ion-button
+          id="buyButtonViking"
+          class="ion-button-buy"
+          color="success"
+          (click)="disableButV('habilitarViking')"
+          >Compra</ion-button
+        >
+        <ion-button
+          id="habilitarViking"
+          class="ion-button-equip"
+          color="success"
+          [disabled]="true"
+          (click)="mudar9()"
+          >Equipar</ion-button
+        >
+      </div>
+    </ion-label>
+  </ion-item>
+</ion-content>

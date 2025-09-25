@@ -1,0 +1,85 @@
+# Specifies intentionally untracked files to ignore when using Git
+# http://git-scm.com/docs/gitignore
+
+# Arquivos do sistema
+*~
+*.sw[mnpcod]
+.tmp
+*.tmp
+*.tmp.*
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+UserInterfaceState.xcuserstate
+$RECYCLE.BIN/
+
+# Logs
+*.log
+log.txt
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependências e build
+/node_modules
+/.pnp
+.pnp.js
+/dist
+/www
+/platforms
+/plugins
+/.sourcemaps
+
+# IDEs e editores
+/.idea
+/.ionic
+/.vscode
+/.sass-cache
+/.versions
+/.angular
+*.sublime-workspace
+*.sublime-project
+.project
+.classpath
+*.launch
+.settings/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Testes
+/coverage
+/test-results
+/cypress/videos/
+/cypress/screenshots/
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Capacitor
+/ios/App/public/
+/android/app/src/main/assets/public
+/resources/android/*
+/resources/ios/*
+
+# Misc
+.DS_Store
+Thumbs.db
+UserInterfaceState.xcuserstate
+$RECYCLE.BIN/
+.directory
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent

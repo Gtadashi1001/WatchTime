@@ -1,0 +1,24 @@
+<ion-app>
+  <ion-content [fullscreen]="true">
+   
+    <div class="circle-wrap">
+      <div class="circle">
+        <div class="inside-circle">
+          <h1>{{ time | async }}</h1>
+        </div>
+      </div>
+    </div>
+    <div id="btn">
+      <ion-button color="success" (click)="startTimer(tempo)"
+        >INICIAR</ion-button
+      >
+      <ion-button color="success" (click)="btnstopTimer()">PARAR</ion-button>
+    </div>
+    <div id="btnPicker">
+      <ion-button color="success" (click)="openPicker()">TEMPO</ion-button>
+    </div>
+    <div id="img">
+    <img  src="/assets/gifPenguim.gif" width="180px" >
+  </div>
+  </ion-content>
+</ion-app>

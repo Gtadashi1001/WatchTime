@@ -1,0 +1,94 @@
+#iconTime{
+  font-size: 140px;
+  text-align: center;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 28%;
+  color: #0b924f;;
+  transform: translateY(-50%);
+}
+
+#lbl{
+  color: #0b924f;
+  position: absolute;
+  text-align: center;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  left: 0;
+  right: 0;
+  top: 32%;
+}
+
+#input-email{
+  color: #0b924f;
+  position: absolute;
+  text-align: left;
+  left: 0;
+  right: 0;
+  top: 49%;
+  transform: translateY(-50%);
+}
+
+#input-email ion-label {
+
+  right: 100;
+  font-size: 17px;
+  color:#0b924f
+
+}
+
+#input-email ion-input {
+
+
+  background-color: #e5ebe8;
+  font-size: 13px;
+}
+
+
+#input-senha{
+  color: #0b924f;
+  position: absolute;
+  text-align: left;
+  left: 0;
+  right: 0;
+  top: 63%;
+  transform: translateY(-50%);
+}
+
+#input-senha ion-label {
+
+  right: 100;
+  font-size: 17px;
+  color:#0b924f
+
+}
+
+#input-senha ion-input {
+
+
+  background-color: #e5ebe8;
+  font-size: 13px;
+}
+
+
+#btn_password{
+  position: absolute;
+  text-align: center;
+  color: #0b924f;
+  left: 0;
+  right: 0;
+  top: 73%;
+}
+
+
+#btn{
+  position: absolute;
+  text-align: center;
+  left: 0;
+  right: 0;
+  top: 73%;
+}
+
+.sla{
+  background-color: green;
+}

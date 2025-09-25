@@ -1,0 +1,39 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button text="Voltar" color="success"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div id="iconTime">
+    <ion-icon name="log-in-outline"></ion-icon>
+  </div>
+
+  <div id="lbl">
+    <h1>Login</h1>
+  </div>
+
+
+<div id="input-email">
+  <ion-item class="sla">
+    <ion-label position="stacked"><b>EMAIL</b></ion-label>
+    <br>
+    <ion-input type="email" placeholder="Insira o seu email aqui" [(ngModel)]="userLogin.email"></ion-input>
+  </ion-item>
+</div>
+
+
+<div id="input-senha">
+  <ion-item>
+    <ion-label position="stacked"><b>SENHA</b></ion-label>
+    <br>
+    <ion-input type="password" placeholder="Insira a senha" [(ngModel)]="userLogin.password" ></ion-input>
+  </ion-item>
+</div>
+
+
+<div id="btn">
+  <ion-button  expand="block" color="success" (click)="login()">Entrar</ion-button>
+</div>

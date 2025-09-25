@@ -1,0 +1,59 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button text="Voltar" color="success"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+
+   <div id="iconPeople">
+    <ion-icon name="people"></ion-icon>
+  </div>
+
+  <div id="iconCirculo">
+    <ion-icon name="radio-button-off"></ion-icon>
+  </div>
+
+  <div id="lbl">
+    <strong>Criando uma Conta</strong>
+  </div>
+
+  <div id="input-nome">
+  <ion-item>
+    <ion-label position="stacked"><b>NOME</b></ion-label>
+    <br>
+    <ion-input placeholder="Insira o nome (min. 5 caracteres)"></ion-input>
+  </ion-item>
+</div>
+
+
+<div id="input-email">
+  <ion-item>
+    <ion-label position="stacked"><b>EMAIL</b></ion-label>
+    <br>
+    <ion-input type="email" placeholder="Insira o seu email aqui (min. 5 caracteres)" [(ngModel)]="userRegister.email"></ion-input>
+  </ion-item>
+</div>
+
+
+<div id="input-senha">
+  <ion-item>
+    <ion-label position="stacked"><b>SENHA</b></ion-label>
+    <br>
+    <ion-input type="password" placeholder="Insira a senha (min. 5 caracteres)"[(ngModel)]="userRegister.password"></ion-input>
+  </ion-item>
+</div>
+
+
+<div id="lbl2">
+  <strong>Ao se cadastrar, você concorda com nossos Termos, Política de Dados e Política de Cookies</strong>
+</div>
+
+<div id="btn">
+  <ion-button  expand="block" color="success"  (click)="register()">Entrar</ion-button>
+
+</div>
+
+</ion-content>

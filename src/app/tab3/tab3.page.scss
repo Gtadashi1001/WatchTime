@@ -1,0 +1,70 @@
+* {
+  box-sizing: border-box;
+}
+ion-item {
+  --padding-start: 10px;
+  --inner-padding-end: 10px;
+
+  ion-thumbnail {
+    height: 100%;
+    margin-inline-end: 10px;
+
+    ion-icon {
+      font-size: 48px;
+      color: #dcdcdc;
+    }
+  }
+  h1 {
+    font-weight: bold;
+    font-size: 0.9rem;
+  }
+  h2 {
+    font-weight: bold;
+    font-size: 0.8rem;
+  }
+  p {
+    font-size: 0.6rem;
+  }
+  p + p {
+    color: #8a8a8a;
+  }
+  ion-chip {
+    padding-inline: 0;
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    justify-content: center;
+    border-width: 3px;
+  }
+  ion-button-buy {
+    display: flex;
+    position: relative;
+    margin-left: 100px;
+    height: 30px;
+    width: 70px;
+  }
+
+  ion-icon {
+    margin-right: 200px;
+  }
+}
+ion-toolbar {
+  text-align: center;
+}
+.mascote {
+  background-color: rgb(63, 204, 110);
+  text-align: center;
+  color: white;
+  border-radius: 10px;
+}
+.loja {
+  background-color: rgb(63, 204, 110);
+  text-align: center;
+  color: white;
+  border-radius: 10px;
+}
+.creditos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
